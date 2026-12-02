@@ -1,5 +1,9 @@
 # Rubik's Cube solver — lookup + two-phase fallback
 
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chnasa/rubiks-cube-solver-hybrid-20261201/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chnasa/rubiks-cube-solver-hybrid-20261201/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+
 A hybrid entry for make.fun's Rubik's Cube solver bounty
 (`rubiks-cube-solver-01-run-20261129`, $175, closes 2 Dec 2026 19:00 WIB).
 
